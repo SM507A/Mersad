@@ -1,0 +1,13 @@
+{
+  "knownHosts": {
+    "www.microsoft.com": "Microsoft",
+    "account.microsoft.com": "Microsoft",
+    "accounts.google.com": "Google",
+    "www.google.com": "Google",
+    "apple.com": "Apple",
+    "account.apple.com": "Apple",
+    "github.com": "GitHub",
+    "www.paypal.com": "PayPal"
+  },
+  "demoHosts": ["parcel-support.example", "account-review.example"]
+}
